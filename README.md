@@ -32,7 +32,8 @@ It contains:
 * This is a diagram of the overall communication architecture of the sorter, around [key communication variables](https://github.com/wenzel-lab/droplet-sorting-FPGA-controller/blob/master/files/droplet_sorter_variables_workinprogress.xlsx). This repository contains the software for the red part - the RedPitaya.
 
    ![ScreenShot](/files/CommunicationDiagram.jpg?raw=true)
-  
+
+* The example droplet traces in [data/droplet_test_acq_2020-02-21](data/droplet_test_acq_2020-02-21) were recorded in February 2020 on a LabVIEW-based droplet sorting set-up at EMBL Heidelberg (Merten group), not on the RITMOS sorter. We use them to generate test waveforms ([generate_droplet_waveforms.py](generate_droplet_waveforms.py)) for developing and testing the FPGA code.
 
 ## Contribute
 
